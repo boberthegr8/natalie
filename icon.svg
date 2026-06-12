@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#16233b"/>
+  <circle cx="256" cy="256" r="186" fill="none" stroke="#e0653f" stroke-width="8"/>
+  <circle cx="256" cy="256" r="168" fill="none" stroke="#cdbfa6" stroke-width="2"/>
+  <text x="256" y="312" font-family="Georgia, 'Times New Roman', serif" font-size="220" font-weight="600" fill="#f4ede0" text-anchor="middle">B</text>
+  <text x="256" y="404" font-family="monospace" font-size="30" letter-spacing="6" fill="#cdbfa6" text-anchor="middle">RIBO</text>
+</svg>
